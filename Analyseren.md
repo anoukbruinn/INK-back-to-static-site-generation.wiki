@@ -55,6 +55,9 @@ Not all development team members will always have the same responsibilities. For
 
 
 
-### Scrum Master: Arexan (Anouk assistente)
-### Product owner: Jalal
-### Development team: Suus, Fatih en Anouk
+## Sprintreview
+
+<img width="816" alt="Scherm­afbeelding 2023-12-21 om 12 54 33" src="https://github.com/anoukbruinn/INK-back-to-static-site-generation/assets/112856687/0fc95532-e076-44f5-b2f4-2cd9f5dca35a">
+
+<img width="816" alt="Scherm­afbeelding 2023-12-21 om 12 54 13" src="https://github.com/anoukbruinn/INK-back-to-static-site-generation/assets/112856687/c7637298-85c5-4d51-8872-b2e76f9322bb">
+
