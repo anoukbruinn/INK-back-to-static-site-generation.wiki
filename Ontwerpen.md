@@ -1,1 +1,1 @@
-d
+Als ontwerp hebben wij dezelfde ontwerpen aangehouden die wij hiervoor al hadden gemaakt. 
