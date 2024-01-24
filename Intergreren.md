@@ -43,7 +43,7 @@ Het grootste verschil tussen SSG en SSR zit hem in hoe ze webinhoud laten zien. 
 
 ## Conclusie
 
-Onze uiteindelijke conclusie is om te gaan werken met SSR. Deze keuze hebben wij gemaakt aan onder andere overleg met de docenten en ons onderzoek naar de juiste deployment.
+Onze uiteindelijke conclusie is om te gaan werken met SSG. Deze keuze hebben wij gemaakt aan onder andere overleg met de docenten en ons onderzoek naar de juiste deployment.
 
 We hebben een statische site generator gebruikt voor ons teamproject omdat onze website vooral statisch is. Dat betekent dat de meeste inhoud niet vaak verandert. Voor die dynamische stukken gebruiken we gegevens van een CMS. De statische site generator helpt ons om de website snel te maken en gemakkelijk te beheren, terwijl het CMS ons de flexibiliteit geeft om bepaalde delen regelmatig bij te werken
 
