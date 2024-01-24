@@ -39,7 +39,18 @@ Het grootste verschil tussen SSG en SSR zit hem in hoe ze webinhoud laten zien. 
 
 ## _Overwegingen_
 
+### Argumenten voor 
 
+1.  SEO. De snelheid en prestatievoordelen van SSG dragen bij aan een betere SEO doordat zoekmachines de gebruikerservaring en laadtijden als cruciale factoren beschouwen bij het bepalen van de rangschikking van websites in de zoekresultaten.
+2.  Snelle laadtijd. Snelle laadtijden zorgen voor een directe en vlotte gebruikerservaring. Gebruikers zijn meer geneigd om op een website te blijven en de inhoud te verkennen wanneer pagina's snel laden. Dit resulteert in een hogere betrokkenheid, meer paginaweergaven en uiteindelijk een positief signaal voor zoekmachines dat de inhoud waardevol is.
+3.  Eigen control over website. Er hoeft geen systeembeheerder aan de knoppen te zitten om de website aan te passen.
+4. Beter perfomance op de website
+5. E=Handige process van deployment
+
+### Argumenten tegen 
+
+1. statische sitegeneratoren (SSG) potentieel langer worden. De buildtijd wordt beïnvloed door verschillende factoren, zoals de omvang van de website, de complexiteit van de inhoud, het aantal pagina's en de hoeveelheid media-inhoud.
+2. Niet geschrikt voor realtime. Statische sitegeneratoren (SSG) zijn over het algemeen niet geschikt voor real-time content updates of dynamische content die onmiddellijke wijzigingen vereist in reactie op gebruikersinteractie.
 
 ## Conclusie
 
