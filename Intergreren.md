@@ -45,7 +45,7 @@ Het grootste verschil tussen SSG en SSR zit hem in hoe ze webinhoud laten zien. 
 2.  Snelle laadtijd. Snelle laadtijden zorgen voor een directe en vlotte gebruikerservaring. Gebruikers zijn meer geneigd om op een website te blijven en de inhoud te verkennen wanneer pagina's snel laden. Dit resulteert in een hogere betrokkenheid, meer paginaweergaven en uiteindelijk een positief signaal voor zoekmachines dat de inhoud waardevol is.
 3.  Eigen control over website. Er hoeft geen systeembeheerder aan de knoppen te zitten om de website aan te passen.
 4. Beter perfomance op de website
-5. E=Handige process van deployment
+5. Handige process van deployment
 
 ### Argumenten tegen 
 
